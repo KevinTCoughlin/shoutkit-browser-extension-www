@@ -9,6 +9,12 @@ a:hover {
   color: #fff;
 }
 
+/* A link inside a sentence is the same white as the text around it, so the
+   underline is what marks it as a link (WCAG 1.4.1). */
+.lead a:not(.btn) {
+  text-decoration: underline;
+}
+
 /* Custom default button */
 .btn-secondary,
 .btn-secondary:hover,
