@@ -68,6 +68,12 @@
     <p>Sorry, but the page you were trying to view does not exist.</p>
     <p class="note">This site is for ShoutKit, a free MIT-licensed browser extension that searches Radio Browser, plays a station in the background, and saves favorites. No accounts and no tracking. <a href="/shoutkit-browser-extension-www/">Back to ShoutKit</a>.</p>
 </main>
+<script>
+    // Local previews serve the site at the origin root.
+    if (!location.pathname.startsWith("/shoutkit-browser-extension-www/")) {
+        document.querySelector("main a").href = "/";
+    }
+</script>
 </body>
 </html>
 <!-- IE needs 512+ bytes: https://blogs.msdn.microsoft.com/ieinternals/2010/08/18/friendly-http-error-pages/ -->
