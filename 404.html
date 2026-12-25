@@ -70,7 +70,8 @@
 </main>
 <script>
     // Local previews serve the site at the origin root.
-    if (!location.pathname.startsWith("/shoutkit-browser-extension-www/")) {
+    const localPreview = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
+    if (localPreview || !location.pathname.startsWith("/shoutkit-browser-extension-www/")) {
         document.querySelector("main a").href = "/";
     }
 </script>
