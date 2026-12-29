@@ -8,6 +8,7 @@ const project = '/shoutkit-browser-extension-www/';
 
 for (const [hostname, expected] of [
     ['localhost', '/'],
+    ['localhost.', '/'],
     ['127.0.0.1', '/'],
     ['127.0.0.2', '/'],
     ['[::1]', '/'],
