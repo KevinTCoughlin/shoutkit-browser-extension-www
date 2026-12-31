@@ -12,7 +12,9 @@ for (const [hostname, expected] of [
     ['preview.localhost', '/'],
     ['127.0.0.1', '/'],
     ['127.0.0.2', '/'],
+    ['0.0.0.0', '/'],
     ['[::1]', '/'],
+    ['[::]', '/'],
     ['kevintcoughlin.com', project],
 ]) {
     test(`404 home link under the project path on ${hostname}`, () => {
